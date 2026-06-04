@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen">
+    <sys_ux_screen action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <app_config display_value="Testingappwrkspc App Config">b493da7069194710547056df95446cc7</app_config>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
+        <event_mappings/>
+        <macroponent display_value="Analytics center">88cfd0cec3302010ec37e0dd9740dde6</macroponent>
+        <macroponent_config/>
+        <name>Analytics Center Default</name>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <required_translations>[ ]</required_translations>
+        <rollback_screen/>
+        <screen_condition/>
+        <screen_type display_value="Analytics Center">b893da705a1947108ad22bd9281fa2bb</screen_type>
+        <sys_class_name>sys_ux_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 11:11:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bc93da707c1947106486bfb313957eaf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Analytics Center Default</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>sys_ux_screen_bc93da707c1947106486bfb313957eaf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 11:11:00</sys_updated_on>
+    </sys_ux_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=bc93da707c1947106486bfb313957eaf"/>
+</record_update>

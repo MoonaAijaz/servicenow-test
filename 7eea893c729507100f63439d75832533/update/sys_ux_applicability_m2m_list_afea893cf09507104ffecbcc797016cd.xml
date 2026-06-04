@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Document Admin">a3ea893ca69507101014dd8e0195b3ce</applicability>
+        <list display_value="Document Approvals">afea893c48950710c716a411ec0e5fcc</list>
+        <order>0</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:46</sys_created_on>
+        <sys_id>afea893cf09507104ffecbcc797016cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_afea893cf09507104ffecbcc797016cd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:46</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>

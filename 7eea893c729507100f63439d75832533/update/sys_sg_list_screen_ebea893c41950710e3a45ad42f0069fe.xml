@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_list_screen">
+    <sys_sg_list_screen action="INSERT_OR_UPDATE">
+        <available_offline>false</available_offline>
+        <description/>
+        <dynamic_prefetch_count/>
+        <empty_state/>
+        <fetch_type>on_demand</fetch_type>
+        <filter/>
+        <hide_filters>false</hide_filters>
+        <hide_screen_name>false</hide_screen_name>
+        <icon display_value="icon-Address-Book">e3ea893cd19507101c4d796003e044fa</icon>
+        <name>Needs Attention</name>
+        <parameter_screen/>
+        <roles_override/>
+        <sys_class_name>sys_sg_list_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:49</sys_created_on>
+        <sys_id>ebea893c41950710e3a45ad42f0069fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Needs Attention</sys_name>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>sys_sg_list_screen_ebea893c41950710e3a45ad42f0069fe</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:49</sys_updated_on>
+    </sys_sg_list_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=ebea893c41950710e3a45ad42f0069fe"/>
+</record_update>

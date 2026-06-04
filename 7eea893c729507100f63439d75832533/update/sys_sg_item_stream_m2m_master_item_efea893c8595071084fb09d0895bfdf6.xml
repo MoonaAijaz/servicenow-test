@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_stream_m2m_master_item">
+    <sys_sg_item_stream_m2m_master_item action="INSERT_OR_UPDATE">
+        <item_stream display_value="Needs Attention Item Stream">e7ea893c93950710ad211035c5de4df9</item_stream>
+        <master_item display_value="Needs Attention Main Item">ebea893c78950710a52091e21e6382f7</master_item>
+        <sys_class_name>sys_sg_item_stream_m2m_master_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:48</sys_created_on>
+        <sys_id>efea893c8595071084fb09d0895bfdf6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>sys_sg_item_stream_m2m_master_item_efea893c8595071084fb09d0895bfdf6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:48</sys_updated_on>
+    </sys_sg_item_stream_m2m_master_item>
+</record_update>

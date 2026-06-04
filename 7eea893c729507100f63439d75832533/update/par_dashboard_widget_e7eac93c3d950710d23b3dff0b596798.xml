@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">e7eac93c9f950710d8fd161ce331d19b</canvas>
+        <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
+        <component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","scoreSize":"lg","headingPosition":"top","sparklineStyle":"area","scoreIcon":"","iconStyle":"background","showScoreDate":false,"useRelativeScoreTime":true,"showScoreUpdateTime":true,"showZero":true,"colorConfig":{"type":"default"},"newReporting":false,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Document Approver 1","sourceType":"table","tableOrViewName":"x_snc_testingapp_document_approver","filterQuery":"state=approved^approverDYNAMIC90d1921e5f510100a9ad2572f2b477fe","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGVzbl9kb2NfYXBwcm92YWxfZG9jdW1lbnRfYXBwcm92ZXIxNjkxNTc4NDcxMzA5","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showHeaderSeparator":false,"headerTitle":"Approvals Completed","showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"refreshRequest":"","showAdditionalGroupBySelector":false,"dataPassthrough":null,"metrics":[{"dataSource":"dGFibGVzbl9kb2NfYXBwcm92YWxfZG9jdW1lbnRfYXBwcm92ZXIxNjkxNTc4NDcxMzA5","id":"ZEdGaWJHVnpibDlrYjJOZllYQndjbTkyWVd4ZlpHOWpkVzFsYm5SZllYQndjbTkyWlhJeE5qa3hOVGM0TkRjeE16QTUxNjkxNTc4NDcyODE2","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":null,"sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"filterConfigurations":[],"contextMenuActions":[],"showMaximumRange":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":false,"period":"M","dateFormat":"default","noDebounce":""}</component_props>
+        <h>13</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"Document Approver 1","code":"PAR_DASHBOARD.e3eac93ce4950710a89b9cc2d798eb9c.e7eac93c3d950710d23b3dff0b596798"},{"comment":"","message":"Approvals Completed","code":"PAR_DASHBOARD.e3eac93ce4950710a89b9cc2d798eb9c.e7eac93c3d950710d23b3dff0b596798"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.e3eac93ce4950710a89b9cc2d798eb9c.e7eac93c3d950710d23b3dff0b596798"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.e3eac93ce4950710a89b9cc2d798eb9c.e7eac93c3d950710d23b3dff0b596798"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e7eac93c3d950710d23b3dff0b596798</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>par_dashboard_widget_e7eac93c3d950710d23b3dff0b596798</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:46</sys_updated_on>
+        <visualization/>
+        <w>14</w>
+        <widget_props/>
+        <x>15</x>
+        <y>3</y>
+    </par_dashboard_widget>
+</record_update>

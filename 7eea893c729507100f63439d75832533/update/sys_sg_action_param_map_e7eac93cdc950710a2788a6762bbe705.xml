@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_action_param_map">
+    <sys_sg_action_param_map action="INSERT_OR_UPDATE">
+        <button display_value="Return document">e7eac93c8a950710c7d6059ba2e90b06</button>
+        <item_parameter display_value="comments">efeac93ce495071006f8c92ee19cad04</item_parameter>
+        <sys_class_name>sys_sg_action_param_map</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:43</sys_created_on>
+        <sys_id>e7eac93cdc950710a2788a6762bbe705</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>efeac93ce495071006f8c92ee19cad04</sys_name>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>sys_sg_action_param_map_e7eac93cdc950710a2788a6762bbe705</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:43</sys_updated_on>
+        <ui_parameter display_value="Reason for returning">e7eac93ce9950710445742582a67d604</ui_parameter>
+    </sys_sg_action_param_map>
+</record_update>

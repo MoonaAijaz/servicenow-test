@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m">
+    <ais_search_profile_ais_dictionary_m2m action="INSERT_OR_UPDATE">
+        <dictionary display_value="x_snc_testingapp_document_approval_searc">efeac93ca8950710f062f332390036b5</dictionary>
+        <dictionary_reference_qualifier/>
+        <marked_for_deletion>false</marked_for_deletion>
+        <profile display_value="Document Approval Search Profile">6feac93c98950710d8197ec33f7444b6</profile>
+        <sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:55</sys_created_on>
+        <sys_id>efeac93c62950710fe0b6054de15edb4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_testingapp_document_approval_searc.Document Approval Search Profile</sys_name>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_efeac93c62950710fe0b6054de15edb4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:55</sys_updated_on>
+    </ais_search_profile_ais_dictionary_m2m>
+</record_update>

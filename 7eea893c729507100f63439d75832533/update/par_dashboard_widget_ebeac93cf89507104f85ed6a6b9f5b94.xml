@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">e3eac93c009507106399abe8946cda9b</canvas>
+        <component display_value="List - Simple">2b1c080881e05dc63b917044290b233f</component>
+        <component_props>{"table":"x_snc_testingapp_document_approver","fixedQuery":"","listTitle":"All Active Tasks","columns":"document.number,sys_created_on,document.submitter,document.name,document.approval_category","maxColumns":5,"query":"approverDYNAMIC90d1921e5f510100a9ad2572f2b477fe^state=approved","groupByField":"","limit":9,"hideViewAll":false,"hideHighlightedValues":false,"highlightedValueConfigId":"","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"wordWrap":true,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":true,"hideDotwalk":true,"hideColumnReorder":true,"hideRowSelector":false,"hideColumnGrouping":true,"hideColumnResizing":false,"hideColumnFiltering":true,"hideColumnSorting":false,"hideHeader":true,"hideTitle":true,"hideTitleRowCount":true,"hideLastRefreshedText":true,"hideRefreshButton":true,"hideInlineEditing":true,"refreshRequested":"","noDebounce":""}</component_props>
+        <h>13</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"All Active Tasks","code":"PAR_DASHBOARD.ebeac93c559507103b18c49928d3af9b.ebeac93cf89507104f85ed6a6b9f5b94"},{"comment":"","message":"All Active Tasks","code":"PAR_DASHBOARD.ebeac93c559507103b18c49928d3af9b.ebeac93cf89507104f85ed6a6b9f5b94"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ebeac93cf89507104f85ed6a6b9f5b94</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>par_dashboard_widget_ebeac93cf89507104f85ed6a6b9f5b94</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:39</sys_updated_on>
+        <visualization/>
+        <w>32</w>
+        <widget_props/>
+        <x>16</x>
+        <y>20</y>
+    </par_dashboard_widget>
+</record_update>

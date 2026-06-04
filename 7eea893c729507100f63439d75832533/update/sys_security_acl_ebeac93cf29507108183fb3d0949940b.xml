@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>true</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow write for records in x_snc_testingapp_document_approval, if the ACL script returns true.</description>
+        <local_or_existing/>
+        <name>x_snc_testingapp_document_approval</name>
+        <operation display_value="write">write</operation>
+        <script><![CDATA[answer = false;
+
+if (gs.hasRole('x_snc_testingapp.approver') || gs.hasRole('x_snc_testingapp.admin') || (gs.hasRole('x_snc_testingapp.submitter') && gs.getUserName() == current.sys_created_by && current.status != 'submitted') || current.isNewRecord()) 
+    answer = true;]]></script>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:57</sys_created_on>
+        <sys_id>ebeac93cf29507108183fb3d0949940b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_testingapp_document_approval</sys_name>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>sys_security_acl_ebeac93cf29507108183fb3d0949940b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:57</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

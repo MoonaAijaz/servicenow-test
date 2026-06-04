@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_chart">
+    <sys_sg_chart action="INSERT_OR_UPDATE">
+        <data_visualization/>
+        <jump_to_screen display_value="Navigate to document approvals this month">e7eac93c26950710cb7195b6e47aeb00</jump_to_screen>
+        <name>Approvals This Month</name>
+        <report display_value="Approvals This Month">2feac93c379507107a38f760d3427f19</report>
+        <sys_class_name>sys_sg_chart</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:42</sys_created_on>
+        <sys_id>ebea893c20950710862f4ddc1d2865fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Approvals This Month</sys_name>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>sys_sg_chart_ebea893c20950710862f4ddc1d2865fd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:42</sys_updated_on>
+        <title/>
+        <type>report</type>
+        <widget/>
+    </sys_sg_chart>
+</record_update>

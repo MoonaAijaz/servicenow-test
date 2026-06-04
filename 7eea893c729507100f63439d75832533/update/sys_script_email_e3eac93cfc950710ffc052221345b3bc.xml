@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>x_snc_testingapp.document_approval_copy_</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript( /* GlideRecord */ current, /* TemplatePrinter */ template,
+    /* Optional EmailOutbound */
+    email, /* Optional GlideRecord */ email_action,
+    /* Optional GlideRecord */
+    event) {
+
+    // Add your code here
+    var color = 'color: #454D5B ;';
+    var font_size = 'font-size:12px';
+    var copy_right = gs.getProperty("x_snc_testingapp.u_copy_right");
+    if (!copy_right) {
+        copy_right = "&copy;2023 Testingapp All rights reserved.";
+    }
+    template.print('<p style="text-align: center; ' + color + '; ' + font_size + ';">' + copy_right + '</p>');
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:41</sys_created_on>
+        <sys_id>e3eac93cfc950710ffc052221345b3bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_testingapp.document_approval_copy_</sys_name>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>sys_script_email_e3eac93cfc950710ffc052221345b3bc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:41</sys_updated_on>
+    </sys_script_email>
+</record_update>

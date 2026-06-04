@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 05:53:57</sys_created_on>
+        <sys_id>e7eac93c9a95071040e0fa9b653e4509</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_testingapp_document_approval_category.x_snc_testingapp.approver</sys_name>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_security_acl display_value="x_snc_testingapp_document_approval_category">e3eac93c3e9507107644ae4479c3ab0c</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_e7eac93c9a95071040e0fa9b653e4509</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 05:53:57</sys_updated_on>
+        <sys_user_role display_value="x_snc_testingapp.approver" name="x_snc_testingapp.approver">2beac93c72950710b85f32c9e9bca7b9</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

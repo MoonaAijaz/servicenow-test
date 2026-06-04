@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_predicate_bundle">
+    <sys_ux_composite_data_m2m_predicate_bundle action="INSERT_OR_UPDATE">
+        <dataset display_value="Custom Portal Landing - My Requests Dataset">dc5256bc22d54710d25c047fbbe2a823</dataset>
+        <order/>
+        <predicate_bundle display_value="My requests - reqested item bundle">d45256bca5d54710fd0304b94c0b5b1e</predicate_bundle>
+        <sys_class_name>sys_ux_composite_data_m2m_predicate_bundle</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 11:05:33</sys_created_on>
+        <sys_id>d85256bc73d547101105291c76d4891d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Testingapp" source="x_snc_testingapp">7eea893c729507100f63439d75832533</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Testingapp">7eea893c729507100f63439d75832533</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_predicate_bundle_d85256bc73d547101105291c76d4891d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 11:05:33</sys_updated_on>
+    </sys_ux_composite_data_m2m_predicate_bundle>
+</record_update>
