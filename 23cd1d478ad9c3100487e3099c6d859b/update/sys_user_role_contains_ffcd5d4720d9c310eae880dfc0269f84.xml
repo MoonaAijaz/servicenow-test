@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_snc_docapp.approver" name="x_snc_docapp.approver">ccdd9d47e6d9c310ca6b940f7fca196a</contains>
+        <role display_value="x_snc_docapp.admin" name="x_snc_docapp.admin">8cdd9d4701d9c31028751936d3bc526b</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:37</sys_created_on>
+        <sys_id>ffcd5d4720d9c310eae880dfc0269f84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_user_role_contains_ffcd5d4720d9c310eae880dfc0269f84</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:37</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

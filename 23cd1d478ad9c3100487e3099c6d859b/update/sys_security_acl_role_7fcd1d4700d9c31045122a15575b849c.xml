@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:44</sys_created_on>
+        <sys_id>7fcd1d4700d9c31045122a15575b849c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_security_acl display_value="0cdd5d4706d9c310cfcb0260adb923be">00dd5d47efd9c310cf7f24eb24d633bf</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_7fcd1d4700d9c31045122a15575b849c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:44</sys_updated_on>
+        <sys_user_role display_value="x_snc_docapp.submitter" name="x_snc_docapp.submitter">84dd9d476ad9c310bf60dc1a6381066b</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

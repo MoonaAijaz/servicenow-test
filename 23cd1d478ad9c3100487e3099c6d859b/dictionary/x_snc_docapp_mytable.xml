@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="db3e954ba1d9c3109f1530cc85f30ea0" label="Mytable" max_length="40" name="x_snc_docapp_mytable" type="collection"/>
+</database>

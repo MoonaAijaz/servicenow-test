@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_template_predicate">
+    <sys_ux_composite_data_template_predicate action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_docapp_document_approval">active=true^EQ<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <custom_condition/>
+        <custom_field_list/>
+        <field_list>name,number,approval_category,description,status,submitter,work_notes,active</field_list>
+        <name>Document Approval Search Config</name>
+        <order>50</order>
+        <predicate_bundle display_value="Document Approval Search Bundle">73cd5d47bbd9c3109c6a0a731b996004</predicate_bundle>
+        <required_roles/>
+        <sys_class_name>sys_ux_composite_data_template_predicate</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:43</sys_created_on>
+        <sys_id>73cd5d4708d9c310ed952d29a088e703</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Document Approval Search Config</sys_name>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_ux_composite_data_template_predicate_73cd5d4708d9c310ed952d29a088e703</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:43</sys_updated_on>
+        <table>x_snc_docapp_document_approval</table>
+        <ux_template display_value="doc-approval-search-result-template">7bcd5d4703d9c310bce143bbd9155504</ux_template>
+    </sys_ux_composite_data_template_predicate>
+</record_update>

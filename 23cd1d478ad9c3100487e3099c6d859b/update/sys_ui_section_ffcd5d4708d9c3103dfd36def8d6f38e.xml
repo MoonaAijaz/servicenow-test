@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="ffcd5d4708d9c3103dfd36def8d6f38e" sys_domain="global" table="x_snc_docapp_document_approver" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>approver</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:34</sys_created_on>
+            <sys_id>fbcd5d4789d9c31031f1aff574f1958f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_docapp_document_approver" sys_domain="global" view="Default view">ffcd5d4708d9c3103dfd36def8d6f38e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:34</sys_created_on>
+            <sys_id>f7cd5d47bed9c3100856758e5f38e090</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_docapp_document_approver" sys_domain="global" view="Default view">ffcd5d4708d9c3103dfd36def8d6f38e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:34</sys_created_on>
+            <sys_id>ffcd5d47e7d9c310eca71c1e4468248d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_docapp_document_approver" sys_domain="global" view="Default view">ffcd5d4708d9c3103dfd36def8d6f38e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:34</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>document</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:34</sys_created_on>
+            <sys_id>fbcd5d47ead9c310167e6e8ac5f32d8e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_docapp_document_approver" sys_domain="global" view="Default view">ffcd5d4708d9c3103dfd36def8d6f38e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:34</sys_created_on>
+            <sys_id>ffcd5d4789d9c310754db9084cd3248c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_docapp_document_approver" sys_domain="global" view="Default view">ffcd5d4708d9c3103dfd36def8d6f38e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:34</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:34</sys_created_on>
+            <sys_id>f7cd5d47e3d9c31055027c59b3f1188d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_docapp_document_approver" sys_domain="global" view="Default view">ffcd5d4708d9c3103dfd36def8d6f38e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:34</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>comments</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:34</sys_created_on>
+            <sys_id>fbcd5d47ccd9c310e3ba4d8d27cfc18b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_docapp_document_approver" sys_domain="global" view="Default view">ffcd5d4708d9c3103dfd36def8d6f38e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:34</sys_created_on>
+            <sys_id>f3cd5d4762d9c3104d2665c356818f8c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_docapp_document_approver" sys_domain="global" view="Default view">ffcd5d4708d9c3103dfd36def8d6f38e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:34</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_snc_docapp_document_approver</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ffcd5d4708d9c3103dfd36def8d6f38e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_docapp_document_approver</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+            <sys_update_name>sys_ui_section_ffcd5d4708d9c3103dfd36def8d6f38e</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:35</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

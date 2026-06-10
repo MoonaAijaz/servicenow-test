@@ -1,0 +1,3180 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation>Single Stage Approval</annotation>
+        <attributes>browserActivatedIn=firefox,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=86988463000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>This is a demo flow for document approval app consisting of a single stage approval.</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>x_snc_docapp_single_stage_approval</internal_name>
+        <label_cache>[{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Company➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"core_company","column_name":"name"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.manager.email","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Manager➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.name","label":"1 - Look Up Record➛Document Approval Record➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sn_doc_approval_document_approval","column_name":"name"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.status","label":"1 - Look Up Record➛Document Approval Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"sn_doc_approval_document_approval","column_name":"status","choices":[{"label":"-- None --","image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"used":false,"value":""},{"image":"","reference":false,"rawLabel":"Submitted","selected":false,"label":"Submitted","missing":false,"used":false,"value":"submitted","parameters":{"name":"sn_doc_approval_document_approval"}},{"image":"","reference":false,"rawLabel":"Returned","selected":false,"label":"Returned","missing":false,"used":false,"value":"returned","parameters":{"name":"sn_doc_approval_document_approval"}},{"image":"","reference":false,"rawLabel":"Approved","selected":false,"label":"Approved","missing":false,"used":false,"value":"approved","parameters":{"name":"sn_doc_approval_document_approval"}},{"image":"","reference":false,"rawLabel":"Rejected","selected":false,"label":"Rejected","missing":false,"used":false,"value":"rejected","parameters":{"name":"sn_doc_approval_document_approval"}}]},{"name":"subflow.document_id","label":"Input➛Document Id","type":"string","base_type":"string","attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"d6126c60-e5a3-48c1-a151-305327285308"}},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record","label":"1 - Look Up Record➛Document Approval Record","reference":"sn_doc_approval_document_approval","reference_display":"Document Approval","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id","label":"1 - Look Up Record➛Document Approval Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sn_doc_approval_document_approval","column_name":"sys_id"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.manager","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.email","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email"},{"name":"8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name","label":"2 - Create or Update Record➛Document Approver Record➛Approver➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id","label":"2 - Create or Update Record➛Document Approver Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sn_doc_approval_document_approver","column_name":"sys_id"},{"name":"8c318f1d-b260-48a9-89a8-fa06592d6975.record","label":"2 - Create or Update Record➛Document Approver Record","reference":"sn_doc_approval_document_approver","reference_display":"Document Approver","type":"reference","base_type":"reference","attributes":{"uiType":"document_id","uiTypeLabel":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8c318f1d-b260-48a9-89a8-fa06592d6975.record.state","label":"2 - Create or Update Record➛Document Approver Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sn_doc_approval_document_approver","column_name":"state","choices":[{"label":"-- None --","image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"used":false,"value":""},{"image":"","reference":false,"rawLabel":"Submitted","selected":false,"label":"Submitted","missing":false,"used":false,"value":"submitted","parameters":{"name":"sn_doc_approval_document_approver"}},{"image":"","reference":false,"rawLabel":"Returned","selected":false,"label":"Returned","missing":false,"used":false,"value":"returned","parameters":{"name":"sn_doc_approval_document_approver"}},{"image":"","reference":false,"rawLabel":"Approved","selected":false,"label":"Approved","missing":false,"used":false,"value":"approved","parameters":{"name":"sn_doc_approval_document_approver"}},{"image":"","reference":false,"rawLabel":"No Longer Required","selected":false,"label":"No Longer Required","missing":false,"used":false,"value":"not_required","parameters":{"name":"sn_doc_approval_document_approver"}},{"image":"","reference":false,"rawLabel":"Rejected","selected":false,"label":"Rejected","missing":false,"used":false,"value":"rejected","parameters":{"name":"sn_doc_approval_document_approver"}}]}]</label_cache>
+        <master_snapshot>00dd9d47d6d9c310e1328ef671888a08</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Single Stage Approval</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>!!!ux_url_prefix!!!</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>04dd9d4703d9c310c1a9e3a51b11a708</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Single Stage Approval</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_hub_flow_04dd9d4703d9c310c1a9e3a51b11a708</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <type>subflow</type>
+        <updation_source/>
+        <version/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_variable_value action="delete_multiple" query="document_key=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=04dd9d4703d9c310c1a9e3a51b11a708^sys_idNOT INc0dd9d472ed9c3101110511c723f8e06"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>04dd9d4703d9c310c1a9e3a51b11a708</id>
+        <name>Single Stage Approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd9d472ed9c3101110511c723f8e06</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=c0dd9d472ed9c3101110511c723f8e06"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=04dd9d4703d9c310c1a9e3a51b11a708^sys_idNOT INc8dd9d477ad9c310cb6e899274183905"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d6126c60-e5a3-48c1-a151-305327285308</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>document_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Document Id</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</model>
+        <model_id>04dd9d4703d9c310c1a9e3a51b11a708</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_04dd9d4703d9c310c1a9e3a51b11a708</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd9d477ad9c310cb6e899274183905</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type/>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c8dd9d477ad9c310cb6e899274183905"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=04dd9d4703d9c310c1a9e3a51b11a708^sys_idNOT INc4dd9d47f6d9c3106fe7861a23485206,7fcd1d47cfd9c3108a572a35ad29d8a1,c4dd9d47e6d9c310d676fe3fa39b7902,ccdd9d4744d9c310ff6e64583fd03f04,c8dd5d475dd9c3103bedc1305f9b8eff,ccdd5d47f2d9c310beba8e629aa4f3fc,c4dd5d4737d9c31065f00d53c622eefe,c8dd5d478ad9c310058bd1a42f0b44fa,c8dd5d4764d9c31089441801cd287afb,c4dd5d4790d9c310980578cbd01b05f4"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>979a1b99-9196-4461-bf71-b0c57881ba29</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd9d47f6d9c3106fe7861a23485206</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>6540a418-193f-4bc9-a76e-070450969598</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c4dd9d47f6d9c3106fe7861a23485206"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c4dd9d47f6d9c3106fe7861a23485206</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd9d47a0d9c310fdee718e10937505</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>status=approved^work_notes=fd-scripted</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c4dd9d47f6d9c3106fe7861a23485206</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd9d47fed9c3105ec3df4f29ab0305</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approval</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c4dd9d47f6d9c3106fe7861a23485206"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>c4dd9d47f6d9c3106fe7861a23485206</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd9d4733d9c310f02682d832918605</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c4dd9d47f6d9c3106fe7861a23485206^sys_idNOT IN7bcd1d470fd9c310ac02d7c2da8343a1"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>values</input_name>
+        <instance>c4dd9d47f6d9c3106fe7861a23485206</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"work_notes":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value. \n**Order number is offset by +1 in Error Handling Section.\n**Available options display upon pressing \".\" after fd_data\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_or_update_record.record.comments;","savedValue":""}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>7bcd1d470fd9c310ac02d7c2da8343a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c4dd9d47f6d9c3106fe7861a23485206"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create or Update Record">ab575ae253b3230034c6ddeeff7b12f1</action_type>
+        <action_type_parent display_value="Create or Update Record">e057d2e253b3230034c6ddeeff7b1261</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>7fcd1d47cfd9c3108a572a35ad29d8a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>8c318f1d-b260-48a9-89a8-fa06592d6975</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=7fcd1d47cfd9c3108a572a35ad29d8a1"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>7fcd1d47cfd9c3108a572a35ad29d8a1</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>73cd1d47cad9c310604bff1b50fa70a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approver</value>
+        <variable display_value="Table Name">27575ae253b3230034c6ddeeff7b12f4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=7fcd1d47cfd9c3108a572a35ad29d8a1"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fields</field>
+        <id>7fcd1d47cfd9c3108a572a35ad29d8a1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>77cd1d47a4d9c310df3e188e3a32efa1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_ab575ae253b3230034c6ddeeff7b12f1</table>
+        <value>document={{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}^approver={{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.manager}}^state=submitted^coalesce_fields=document</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=7fcd1d47cfd9c3108a572a35ad29d8a1"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7fcd1d47cfd9c3108a572a35ad29d8a1"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd9d47e6d9c310d676fe3fa39b7902</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>e0d3190d-f39b-4450-ac07-599a9b344b4f</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c4dd9d47e6d9c310d676fe3fa39b7902"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c4dd9d47e6d9c310d676fe3fa39b7902</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd9d47cbd9c3101230018579d45404</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approver</value>
+        <variable display_value="Table">45ce8a4187120010663ca1bb36cb0bea</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c4dd9d47e6d9c310d676fe3fa39b7902</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd9d47e3d9c3109e415951d8380903</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>state!=submitted</value>
+        <variable display_value="Conditions">49ce8a4187120010663ca1bb36cb0bef</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c4dd9d47e6d9c310d676fe3fa39b7902"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>c4dd9d47e6d9c310d676fe3fa39b7902</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd9d4709d9c310f2f607b51fbf8e02</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_89ce8a4187120010663ca1bb36cb0be3</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c4dd9d47e6d9c310d676fe3fa39b7902"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c4dd9d47e6d9c310d676fe3fa39b7902"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Event">08dd9d4739d9c3105fef2a673e62b825</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>c8ebe44c-3487-4d00-9067-3ff0859af400</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd9d4744d9c310ff6e64583fd03f04</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>ced8cff1-e8ac-493c-bcc1-3a2cc25c0a0e</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=ccdd9d4744d9c310ff6e64583fd03f04"/>
+    <sys_element_mapping action="delete_multiple" query="id=ccdd9d4744d9c310ff6e64583fd03f04"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver</field>
+        <id>ccdd9d4744d9c310ff6e64583fd03f04</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd9d47afd9c310857351917a938702</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver_id</field>
+        <id>ccdd9d4744d9c310ff6e64583fd03f04</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd9d47d7d9c310428b0a40a8302604</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>company</field>
+        <id>ccdd9d4744d9c310ff6e64583fd03f04</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd9d4763d9c310a65c447eecc52b04</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_name</field>
+        <id>ccdd9d4744d9c310ff6e64583fd03f04</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd9d47c4d9c310fdff0b50a3f0f203</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_owner</field>
+        <id>ccdd9d4744d9c310ff6e64583fd03f04</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd9d4725d9c310a58fde343d921703</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email_id</field>
+        <id>ccdd9d4744d9c310ff6e64583fd03f04</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd9d47dfd9c3109ef494e0378a1503</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.email}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>ccdd9d4744d9c310ff6e64583fd03f04</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d471bd9c310e00262afe658ddfe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>ccdd9d4744d9c310ff6e64583fd03f04</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47e3d9c310cdc5c9d51d3071ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ccdd9d4744d9c310ff6e64583fd03f04^sys_idNOT INc0dd9d473cd9c3107573c0d36fce6300,c4dd5d47f4d9c3105a8c38c37255f5ff,ccdd5d4776d9c31045e884bd2c2dcbff"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>email_id</input_name>
+        <instance>ccdd9d4744d9c310ff6e64583fd03f04</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"email_id":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd9d473cd9c3107573c0d36fce6300</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>reason</input_name>
+        <instance>ccdd9d4744d9c310ff6e64583fd03f04</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"reason":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_record.record.comments.getJournalEntry(-1);"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47f4d9c3105a8c38c37255f5ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>message</input_name>
+        <instance>ccdd9d4744d9c310ff6e64583fd03f04</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"message":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\nreturn \u0027Your document has been returned\u0027;"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4776d9c31045e884bd2c2dcbff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ccdd9d4744d9c310ff6e64583fd03f04"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Event">08dd9d4739d9c3105fef2a673e62b825</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>14</order>
+        <parent_ui_id>d762098d-f596-47bf-9c52-e515e42ac0f9</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d475dd9c3103bedc1305f9b8eff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>a51433bb-c88e-40db-a399-609d25fb9332</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c8dd5d475dd9c3103bedc1305f9b8eff"/>
+    <sys_element_mapping action="delete_multiple" query="id=c8dd5d475dd9c3103bedc1305f9b8eff"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver</field>
+        <id>c8dd5d475dd9c3103bedc1305f9b8eff</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd9d477dd9c310691f10eea548b802</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver_id</field>
+        <id>c8dd5d475dd9c3103bedc1305f9b8eff</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd9d472dd9c31013947b8f60022a01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>company</field>
+        <id>c8dd5d475dd9c3103bedc1305f9b8eff</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd9d4783d9c3108a3f18f0c339a301</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_name</field>
+        <id>c8dd5d475dd9c3103bedc1305f9b8eff</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd9d4734d9c3107476746a6e88b001</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_owner</field>
+        <id>c8dd5d475dd9c3103bedc1305f9b8eff</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd9d4732d9c3109e56b8b3ae20cc01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email_id</field>
+        <id>c8dd5d475dd9c3103bedc1305f9b8eff</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd9d47cfd9c3101628e2753f5ad200</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.email}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>c8dd5d475dd9c3103bedc1305f9b8eff</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd9d477dd9c310396b41f0c3726800</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>c8dd5d475dd9c3103bedc1305f9b8eff</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd9d475ed9c310d17dbca725ce6800</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c8dd5d475dd9c3103bedc1305f9b8eff^sys_idNOT INc8dd5d4750d9c31077e1a036510e4dfe,ccdd5d476ad9c3103814f5b536e628fd"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>message</input_name>
+        <instance>c8dd5d475dd9c3103bedc1305f9b8eff</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"message":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn \u0027Your document has been rejected\u0027;"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4750d9c31077e1a036510e4dfe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>reason</input_name>
+        <instance>c8dd5d475dd9c3103bedc1305f9b8eff</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"reason":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_record.record.comments.getJournalEntry(-1);"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d476ad9c3103814f5b536e628fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c8dd5d475dd9c3103bedc1305f9b8eff"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47f2d9c310beba8e629aa4f3fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>1bccda56-a014-4626-a57f-eb51cec42306</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=ccdd5d47f2d9c310beba8e629aa4f3fc"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ccdd5d47f2d9c310beba8e629aa4f3fc</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47a5d9c310d68862c7b6da37fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approval</value>
+        <variable display_value="Table">d909f99587003300663ca1bb36cb0ba4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=ccdd5d47f2d9c310beba8e629aa4f3fc"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>ccdd5d47f2d9c310beba8e629aa4f3fc</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47fdd9c31023564c6dabb8b9fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
+        <value>sys_id={{subflow.document_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ccdd5d47f2d9c310beba8e629aa4f3fc"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ccdd5d47f2d9c310beba8e629aa4f3fc"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Event">08dd9d4739d9c3105fef2a673e62b825</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4737d9c31065f00d53c622eefe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>a99d4700-da0c-4f8c-bce4-a29fc3b64677</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c4dd5d4737d9c31065f00d53c622eefe"/>
+    <sys_element_mapping action="delete_multiple" query="id=c4dd5d4737d9c31065f00d53c622eefe"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver</field>
+        <id>c4dd5d4737d9c31065f00d53c622eefe</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4711d9c3104e76fe35b16e78fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver_id</field>
+        <id>c4dd5d4737d9c31065f00d53c622eefe</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47a4d9c31034264a7c981d4efd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>company</field>
+        <id>c4dd5d4737d9c31065f00d53c622eefe</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d475dd9c310dd102f012260ccfd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_name</field>
+        <id>c4dd5d4737d9c31065f00d53c622eefe</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47efd9c31047b11e78a44fe8fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_owner</field>
+        <id>c4dd5d4737d9c31065f00d53c622eefe</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4755d9c310b633f9703b91d1f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email_id</field>
+        <id>c4dd5d4737d9c31065f00d53c622eefe</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d471ad9c310fa8c18e4c42535f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.manager.email}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>c4dd5d4737d9c31065f00d53c622eefe</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d472cd9c31057451d0d3a9b86fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.status}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>c4dd5d4737d9c31065f00d53c622eefe</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47abd9c310f955b5550e2236fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c4dd5d4737d9c31065f00d53c622eefe^sys_idNOT INc4dd5d4755d9c3103ce52337f75313f9,c4dd5d47c0d9c310fa4c9056abcb92fa,ccdd5d4742d9c3107091f1336e6260f9,ccdd5d47b5d9c310f7c1cb82856aeafb"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>document_owner</input_name>
+        <instance>c4dd5d4737d9c31065f00d53c622eefe</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"document_owner":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4755d9c3103ce52337f75313f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>message</input_name>
+        <instance>c4dd5d4737d9c31065f00d53c622eefe</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"message":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn \u0027You have a document to review\u0027;"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47c0d9c310fa4c9056abcb92fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>document_name</input_name>
+        <instance>c4dd5d4737d9c31065f00d53c622eefe</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"document_name":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4742d9c3107091f1336e6260f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>email_id</input_name>
+        <instance>c4dd5d4737d9c31065f00d53c622eefe</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"email_id":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47b5d9c310f7c1cb82856aeafb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c4dd5d4737d9c31065f00d53c622eefe"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id>c8ebe44c-3487-4d00-9067-3ff0859af400</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d478ad9c310058bd1a42f0b44fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>b0b653c2-0eff-43b2-bd40-2b43f54da2c7</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c8dd5d478ad9c310058bd1a42f0b44fa"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c8dd5d478ad9c310058bd1a42f0b44fa</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47a8d9c310196f090f4413a0f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approval</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c8dd5d478ad9c310058bd1a42f0b44fa</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47bbd9c3104935489af8da0afa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>status=returned^work_notes=fd-scripted</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c8dd5d478ad9c310058bd1a42f0b44fa"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>c8dd5d478ad9c310058bd1a42f0b44fa</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47ead9c31025bd798f55a91dfb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c8dd5d478ad9c310058bd1a42f0b44fa^sys_idNOT IN7fcd1d4753d9c31023b5d6e679ff2ca0"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>values</input_name>
+        <instance>c8dd5d478ad9c310058bd1a42f0b44fa</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"work_notes":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value. \n**Order number is offset by +1 in Error Handling Section.\n**Available options display upon pressing \".\" after fd_data\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_or_update_record.record.comments;","savedValue":""}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>7fcd1d4753d9c31023b5d6e679ff2ca0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c8dd5d478ad9c310058bd1a42f0b44fa"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Event">08dd9d4739d9c3105fef2a673e62b825</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>979a1b99-9196-4461-bf71-b0c57881ba29</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4764d9c31089441801cd287afb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>3d5b9d74-5170-4a8b-8888-764b03ee96eb</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c8dd5d4764d9c31089441801cd287afb"/>
+    <sys_element_mapping action="delete_multiple" query="id=c8dd5d4764d9c31089441801cd287afb"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver</field>
+        <id>c8dd5d4764d9c31089441801cd287afb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47d6d9c310d01eb14beb5331f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver_id</field>
+        <id>c8dd5d4764d9c31089441801cd287afb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4709d9c310bbd99fdfe79fe2f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>company</field>
+        <id>c8dd5d4764d9c31089441801cd287afb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d478ed9c3100512b2a3f7bbf8f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_name</field>
+        <id>c8dd5d4764d9c31089441801cd287afb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4704d9c3106c4370d67c31e7f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_owner</field>
+        <id>c8dd5d4764d9c31089441801cd287afb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47afd9c310621f9472c94311f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email_id</field>
+        <id>c8dd5d4764d9c31089441801cd287afb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4753d9c31033d84da3008347f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.email}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>c8dd5d4764d9c31089441801cd287afb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4799d9c3100f5d380436c59af7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>c8dd5d4764d9c31089441801cd287afb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4738d9c310d82a41b13ad4a1f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c8dd5d4764d9c31089441801cd287afb^sys_idNOT INc4dd5d4756d9c310975dc9f7d5bea4f6,c4dd5d47f0d9c310a9aca406886faff5,c8dd5d474ed9c310bba49aec8342a3f6,c8dd5d4770d9c310e8f3edbeda7fc6f7,c8dd5d47ead9c310399b4d499389e8f8,ccdd5d473ad9c310bd0794aa4e6464f7"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>company</input_name>
+        <instance>c8dd5d4764d9c31089441801cd287afb</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"company":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4756d9c310975dc9f7d5bea4f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>message</input_name>
+        <instance>c8dd5d4764d9c31089441801cd287afb</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"message":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn \u0027Your document has been approved\u0027;"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47f0d9c310a9aca406886faff5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>email_id</input_name>
+        <instance>c8dd5d4764d9c31089441801cd287afb</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"email_id":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d474ed9c310bba49aec8342a3f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>status</input_name>
+        <instance>c8dd5d4764d9c31089441801cd287afb</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"status":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4770d9c310e8f3edbeda7fc6f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>reason_for_return</input_name>
+        <instance>c8dd5d4764d9c31089441801cd287afb</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"reason_for_return":{"scriptActive":false,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\n"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47ead9c310399b4d499389e8f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>reason</input_name>
+        <instance>c8dd5d4764d9c31089441801cd287afb</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"reason":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_record.record.comments.getJournalEntry(-1);"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d473ad9c310bd0794aa4e6464f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c8dd5d4764d9c31089441801cd287afb"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <generation_source/>
+        <order>15</order>
+        <parent_ui_id>d762098d-f596-47bf-9c52-e515e42ac0f9</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4790d9c310980578cbd01b05f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>0922a0db-ef1d-4937-b567-1bccf564b2ac</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c4dd5d4790d9c310980578cbd01b05f4"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c4dd5d4790d9c310980578cbd01b05f4</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47fad9c310be4b612eda3b58f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>status=rejected^work_notes=fd-scripted</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c4dd5d4790d9c310980578cbd01b05f4</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4716d9c31069dd5335beaf53f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approval</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c4dd5d4790d9c310980578cbd01b05f4"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>c4dd5d4790d9c310980578cbd01b05f4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4794d9c310758d1f651107fef2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c4dd5d4790d9c310980578cbd01b05f4^sys_idNOT IN7bcd1d472cd9c310fccd4ed85d9f27a0"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>values</input_name>
+        <instance>c4dd5d4790d9c310980578cbd01b05f4</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"work_notes":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value. \n**Order number is offset by +1 in Error Handling Section.\n**Available options display upon pressing \".\" after fd_data\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_or_update_record.record.comments;","savedValue":""}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>7bcd1d472cd9c310fccd4ed85d9f27a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c4dd5d4790d9c310980578cbd01b05f4"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=04dd9d4703d9c310c1a9e3a51b11a708^sys_idNOT INc0dd5d475ad9c3109f4b460c99b0e7f1,c0dd5d4774d9c3107055cb7390c956f4,c4dd5d4701d9c3101614cce6ec1ea3ee,c4dd5d4703d9c3101639c36da0bd92f1,c8dd5d475ad9c310f16febee0b6cb1f1,c8dd5d47edd9c310eac25840adbf30ef"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7bcd1d476cd9c31036d799445b72819f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>979a1b99-9196-4461-bf71-b0c57881ba29</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d475ad9c3109f4b460c99b0e7f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>423ea012-c51a-42bb-b340-023487961b5d</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c0dd5d475ad9c3109f4b460c99b0e7f1"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c0dd5d475ad9c3109f4b460c99b0e7f1"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c0dd5d475ad9c3109f4b460c99b0e7f1"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">77cd1d47b3d9c3100b8e4aa652120ba0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4774d9c3107055cb7390c956f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>979a1b99-9196-4461-bf71-b0c57881ba29</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c0dd5d4774d9c3107055cb7390c956f4"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>c0dd5d4774d9c3107055cb7390c956f4</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4733d9c3106b3eeaea95294bf2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>Approved</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c0dd5d4774d9c3107055cb7390c956f4"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>c0dd5d4774d9c3107055cb7390c956f4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47cfd9c3105bf87838ecfaf4f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}=approved</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c0dd5d4774d9c3107055cb7390c956f4"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c0dd5d4774d9c3107055cb7390c956f4"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">73cd1d4702d9c310cfc66ee44f038f9f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>c8ebe44c-3487-4d00-9067-3ff0859af400</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4701d9c3101614cce6ec1ea3ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>3d266c9b-fd12-4b9e-af17-c24120616c5f</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c4dd5d4701d9c3101614cce6ec1ea3ee"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c4dd5d4701d9c3101614cce6ec1ea3ee"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c4dd5d4701d9c3101614cce6ec1ea3ee"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">73cd1d47dcd9c310cae5d883199b6ea0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d762098d-f596-47bf-9c52-e515e42ac0f9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4703d9c3101639c36da0bd92f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>d683e08e-e237-4968-9076-bdac84bfc528</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c4dd5d4703d9c3101639c36da0bd92f1"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c4dd5d4703d9c3101639c36da0bd92f1"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c4dd5d4703d9c3101639c36da0bd92f1"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7fcd1d4729d9c310d12e7a480d9d7d9f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d475ad9c310f16febee0b6cb1f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>d762098d-f596-47bf-9c52-e515e42ac0f9</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c8dd5d475ad9c310f16febee0b6cb1f1"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>c8dd5d475ad9c310f16febee0b6cb1f1</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4758d9c310a0fee54c964e30f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>Rejected</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c8dd5d475ad9c310f16febee0b6cb1f1"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>c8dd5d475ad9c310f16febee0b6cb1f1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4717d9c3101ad9ce9306b5eff1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}=rejected</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c8dd5d475ad9c310f16febee0b6cb1f1"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c8dd5d475ad9c310f16febee0b6cb1f1"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">77cd1d475dd9c31006553367e3dbd89f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47edd9c310eac25840adbf30ef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>c8ebe44c-3487-4d00-9067-3ff0859af400</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c8dd5d47edd9c310eac25840adbf30ef"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>c8dd5d47edd9c310eac25840adbf30ef</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d470cd9c3106debbe9d1b0a9cf2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>Returned</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c8dd5d47edd9c310eac25840adbf30ef"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>c8dd5d47edd9c310eac25840adbf30ef</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47e3d9c310e7298de592d074f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}=returned</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c8dd5d47edd9c310eac25840adbf30ef"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c8dd5d47edd9c310eac25840adbf30ef"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>document_id</element>
+        <help/>
+        <hint/>
+        <label>Document Id</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_04dd9d4703d9c310c1a9e3a51b11a708</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4799d9c310ec0f1f6c56424eef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Document Id</sys_name>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_04dd9d4703d9c310c1a9e3a51b11a708_document_id_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation>Single Stage Approval</annotation>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>This is a demo flow for document approval app consisting of a single stage approval.</description>
+        <flow_priority/>
+        <internal_name>x_snc_docapp_single_stage_approval</internal_name>
+        <label_cache>[{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Company➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"core_company","column_name":"name"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.manager.email","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Manager➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.name","label":"1 - Look Up Record➛Document Approval Record➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sn_doc_approval_document_approval","column_name":"name"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.status","label":"1 - Look Up Record➛Document Approval Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"sn_doc_approval_document_approval","column_name":"status","choices":[{"label":"-- None --","image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"used":false,"value":""},{"image":"","reference":false,"rawLabel":"Submitted","selected":false,"label":"Submitted","missing":false,"used":false,"value":"submitted","parameters":{"name":"sn_doc_approval_document_approval"}},{"image":"","reference":false,"rawLabel":"Returned","selected":false,"label":"Returned","missing":false,"used":false,"value":"returned","parameters":{"name":"sn_doc_approval_document_approval"}},{"image":"","reference":false,"rawLabel":"Approved","selected":false,"label":"Approved","missing":false,"used":false,"value":"approved","parameters":{"name":"sn_doc_approval_document_approval"}},{"image":"","reference":false,"rawLabel":"Rejected","selected":false,"label":"Rejected","missing":false,"used":false,"value":"rejected","parameters":{"name":"sn_doc_approval_document_approval"}}]},{"name":"subflow.document_id","label":"Input➛Document Id","type":"string","base_type":"string","attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"d6126c60-e5a3-48c1-a151-305327285308"}},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record","label":"1 - Look Up Record➛Document Approval Record","reference":"sn_doc_approval_document_approval","reference_display":"Document Approval","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id","label":"1 - Look Up Record➛Document Approval Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sn_doc_approval_document_approval","column_name":"sys_id"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.manager","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.email","label":"1 - Look Up Record➛Document Approval Record➛Submitter➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email"},{"name":"8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name","label":"2 - Create or Update Record➛Document Approver Record➛Approver➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name"},{"name":"8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id","label":"2 - Create or Update Record➛Document Approver Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sn_doc_approval_document_approver","column_name":"sys_id"},{"name":"8c318f1d-b260-48a9-89a8-fa06592d6975.record","label":"2 - Create or Update Record➛Document Approver Record","reference":"sn_doc_approval_document_approver","reference_display":"Document Approver","type":"reference","base_type":"reference","attributes":{"uiType":"document_id","uiTypeLabel":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8c318f1d-b260-48a9-89a8-fa06592d6975.record.state","label":"2 - Create or Update Record➛Document Approver Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sn_doc_approval_document_approver","column_name":"state","choices":[{"label":"-- None --","image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"used":false,"value":""},{"image":"","reference":false,"rawLabel":"Submitted","selected":false,"label":"Submitted","missing":false,"used":false,"value":"submitted","parameters":{"name":"sn_doc_approval_document_approver"}},{"image":"","reference":false,"rawLabel":"Returned","selected":false,"label":"Returned","missing":false,"used":false,"value":"returned","parameters":{"name":"sn_doc_approval_document_approver"}},{"image":"","reference":false,"rawLabel":"Approved","selected":false,"label":"Approved","missing":false,"used":false,"value":"approved","parameters":{"name":"sn_doc_approval_document_approver"}},{"image":"","reference":false,"rawLabel":"No Longer Required","selected":false,"label":"No Longer Required","missing":false,"used":false,"value":"not_required","parameters":{"name":"sn_doc_approval_document_approver"}},{"image":"","reference":false,"rawLabel":"Rejected","selected":false,"label":"Rejected","missing":false,"used":false,"value":"rejected","parameters":{"name":"sn_doc_approval_document_approver"}}]}]</label_cache>
+        <master>true</master>
+        <name>Single Stage Approval</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>00dd9d47d6d9c310e1328ef671888a08</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <type>subflow</type>
+        <version/>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_variable_value action="delete_multiple" query="document_key=00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=00dd9d47d6d9c310e1328ef671888a08^sys_idNOT INccdd5d4796d9c3101d3c66204de39eee"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>00dd9d47d6d9c310e1328ef671888a08</id>
+        <name>Single Stage Approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4796d9c3101d3c66204de39eee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ccdd5d4796d9c3101d3c66204de39eee"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=00dd9d47d6d9c310e1328ef671888a08^sys_idNOT INc0dd5d4772d9c3100fa74f859ea26cee"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d6126c60-e5a3-48c1-a151-305327285308</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>document_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Document Id</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</model>
+        <model_id>00dd9d47d6d9c310e1328ef671888a08</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_00dd9d47d6d9c310e1328ef671888a08</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4772d9c3100fa74f859ea26cee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type/>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c0dd5d4772d9c3100fa74f859ea26cee"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_hub_action_instance action="delete_multiple" query="flow=00dd9d47d6d9c310e1328ef671888a08^sys_idNOT INccdd5d47c0d9c3107b6e7f4630fb07ed,ccdd5d47b9d9c3100160a51d16bf39ec,7bcd1d470dd9c310eb1c39ee5e60bb9e,c4dd5d47ecd9c3103c37ba45bf285be9,ccdd5d47e7d9c3108d3fc10a6455c4e6,c0dd5d4756d9c310808b5a78752550e5,c8dd5d473bd9c310bf0f83ee0aa281e4,ccdd5d4732d9c31094b792abfcd5c9e4,c0dd5d4793d9c310a5398dcfaf2611e1,ccdd5d47a1d9c310bb401ef3ec0527db"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>979a1b99-9196-4461-bf71-b0c57881ba29</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47c0d9c3107b6e7f4630fb07ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>6540a418-193f-4bc9-a76e-070450969598</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=ccdd5d47c0d9c3107b6e7f4630fb07ed"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ccdd5d47c0d9c3107b6e7f4630fb07ed</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4765d9c310a170703d419dcbed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approval</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ccdd5d47c0d9c3107b6e7f4630fb07ed</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47a1d9c3100038a4cc18dbcaed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>status=approved^work_notes=fd-scripted</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=ccdd5d47c0d9c3107b6e7f4630fb07ed"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>ccdd5d47c0d9c3107b6e7f4630fb07ed</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47c3d9c31051f16835b4888eeb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ccdd5d47c0d9c3107b6e7f4630fb07ed^sys_idNOT IN7fcd1d47e2d9c3101a8784bff30f469e"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>values</input_name>
+        <instance>ccdd5d47c0d9c3107b6e7f4630fb07ed</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"work_notes":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value. \n**Order number is offset by +1 in Error Handling Section.\n**Available options display upon pressing \".\" after fd_data\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_or_update_record.record.comments;","savedValue":""}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>7fcd1d47e2d9c3101a8784bff30f469e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ccdd5d47c0d9c3107b6e7f4630fb07ed"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Event">08dd9d4739d9c3105fef2a673e62b825</action_type>
+        <action_type_parent display_value="Create Event">04dd9d4716d9c31078979206e6a02b25</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>14</order>
+        <parent_ui_id>d762098d-f596-47bf-9c52-e515e42ac0f9</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47b9d9c3100160a51d16bf39ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>a51433bb-c88e-40db-a399-609d25fb9332</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=ccdd5d47b9d9c3100160a51d16bf39ec"/>
+    <sys_element_mapping action="delete_multiple" query="id=ccdd5d47b9d9c3100160a51d16bf39ec"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver</field>
+        <id>ccdd5d47b9d9c3100160a51d16bf39ec</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4787d9c310cb0fe45cb216edec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver_id</field>
+        <id>ccdd5d47b9d9c3100160a51d16bf39ec</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4705d9c310f1ce8d1b788568ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>company</field>
+        <id>ccdd5d47b9d9c3100160a51d16bf39ec</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d474fd9c3101714e5b44cfbc8eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_name</field>
+        <id>ccdd5d47b9d9c3100160a51d16bf39ec</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d478ad9c3107da3ecdb68e27deb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_owner</field>
+        <id>ccdd5d47b9d9c3100160a51d16bf39ec</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d476bd9c310267c0929eade5aec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email_id</field>
+        <id>ccdd5d47b9d9c3100160a51d16bf39ec</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47b6d9c310454657079ed550e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.email}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>ccdd5d47b9d9c3100160a51d16bf39ec</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47c9d9c3105c29cc5d93ccc8e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>ccdd5d47b9d9c3100160a51d16bf39ec</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47f2d9c3107882c25579d9dbe9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ccdd5d47b9d9c3100160a51d16bf39ec^sys_idNOT INc0dd5d4762d9c3105d83599e905d34eb,c8dd5d47f9d9c3101f5dfc09b5b624e9"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>message</input_name>
+        <instance>ccdd5d47b9d9c3100160a51d16bf39ec</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"message":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn \u0027Your document has been rejected\u0027;"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4762d9c3105d83599e905d34eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>reason</input_name>
+        <instance>ccdd5d47b9d9c3100160a51d16bf39ec</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"reason":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_record.record.comments.getJournalEntry(-1);"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47f9d9c3101f5dfc09b5b624e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ccdd5d47b9d9c3100160a51d16bf39ec"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create or Update Record">ab575ae253b3230034c6ddeeff7b12f1</action_type>
+        <action_type_parent display_value="Create or Update Record">e057d2e253b3230034c6ddeeff7b1261</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>7bcd1d470dd9c310eb1c39ee5e60bb9e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>8c318f1d-b260-48a9-89a8-fa06592d6975</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=7bcd1d470dd9c310eb1c39ee5e60bb9e"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>7bcd1d470dd9c310eb1c39ee5e60bb9e</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>77cd1d47edd9c31064a1522c1e21039e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approver</value>
+        <variable display_value="Table Name">27575ae253b3230034c6ddeeff7b12f4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=7bcd1d470dd9c310eb1c39ee5e60bb9e"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fields</field>
+        <id>7bcd1d470dd9c310eb1c39ee5e60bb9e</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>73cd1d47f2d9c310f20e005a73082d9e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_ab575ae253b3230034c6ddeeff7b12f1</table>
+        <value>document={{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}^approver={{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.manager}}^state=submitted^coalesce_fields=document</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=7bcd1d470dd9c310eb1c39ee5e60bb9e"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7bcd1d470dd9c310eb1c39ee5e60bb9e"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Event">08dd9d4739d9c3105fef2a673e62b825</action_type>
+        <action_type_parent display_value="Create Event">04dd9d4716d9c31078979206e6a02b25</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47ecd9c3103c37ba45bf285be9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>a99d4700-da0c-4f8c-bce4-a29fc3b64677</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c4dd5d47ecd9c3103c37ba45bf285be9"/>
+    <sys_element_mapping action="delete_multiple" query="id=c4dd5d47ecd9c3103c37ba45bf285be9"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver</field>
+        <id>c4dd5d47ecd9c3103c37ba45bf285be9</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47b3d9c31006163297cce383ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver_id</field>
+        <id>c4dd5d47ecd9c3103c37ba45bf285be9</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47c3d9c310e78396f30676b0ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>company</field>
+        <id>c4dd5d47ecd9c3103c37ba45bf285be9</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4795d9c310cf2347b961ff70ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_name</field>
+        <id>c4dd5d47ecd9c3103c37ba45bf285be9</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d475cd9c310ff64c1df32cc88e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_owner</field>
+        <id>c4dd5d47ecd9c3103c37ba45bf285be9</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4720d9c310c53a73f6aaa270ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email_id</field>
+        <id>c4dd5d47ecd9c3103c37ba45bf285be9</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47ead9c310d03c063facc6fbe6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.manager.email}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>c4dd5d47ecd9c3103c37ba45bf285be9</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4729d9c310816c2ba5af74d8e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.status}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>c4dd5d47ecd9c3103c37ba45bf285be9</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d477bd9c310e02639fd8d3524e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c4dd5d47ecd9c3103c37ba45bf285be9^sys_idNOT INc0dd5d4700d9c3100944d6eb669b00e8,c0dd5d4763d9c310ea7f2f1f18e986e7,ccdd5d4740d9c31077c8a508fb7964e5,ccdd5d47b8d9c31053898719405331e7"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>email_id</input_name>
+        <instance>c4dd5d47ecd9c3103c37ba45bf285be9</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"email_id":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4700d9c3100944d6eb669b00e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>document_name</input_name>
+        <instance>c4dd5d47ecd9c3103c37ba45bf285be9</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"document_name":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4763d9c310ea7f2f1f18e986e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>message</input_name>
+        <instance>c4dd5d47ecd9c3103c37ba45bf285be9</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"message":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn \u0027You have a document to review\u0027;"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4740d9c31077c8a508fb7964e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>document_owner</input_name>
+        <instance>c4dd5d47ecd9c3103c37ba45bf285be9</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"document_owner":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47b8d9c31053898719405331e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c4dd5d47ecd9c3103c37ba45bf285be9"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id>c8ebe44c-3487-4d00-9067-3ff0859af400</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47e7d9c3108d3fc10a6455c4e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>b0b653c2-0eff-43b2-bd40-2b43f54da2c7</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=ccdd5d47e7d9c3108d3fc10a6455c4e6"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ccdd5d47e7d9c3108d3fc10a6455c4e6</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4764d9c31087eba151f07682e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approval</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ccdd5d47e7d9c3108d3fc10a6455c4e6</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47f9d9c3104fcfe4af0743dde5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>status=returned^work_notes=fd-scripted</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=ccdd5d47e7d9c3108d3fc10a6455c4e6"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>ccdd5d47e7d9c3108d3fc10a6455c4e6</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4738d9c3103d7eeaeaf9ee8fe7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ccdd5d47e7d9c3108d3fc10a6455c4e6^sys_idNOT IN7bcd1d47bfd9c31081d6bcdc46ed3f9d"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>values</input_name>
+        <instance>ccdd5d47e7d9c3108d3fc10a6455c4e6</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"work_notes":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value. \n**Order number is offset by +1 in Error Handling Section.\n**Available options display upon pressing \".\" after fd_data\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_or_update_record.record.comments;","savedValue":""}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>7bcd1d47bfd9c31081d6bcdc46ed3f9d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ccdd5d47e7d9c3108d3fc10a6455c4e6"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4756d9c310808b5a78752550e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>1bccda56-a014-4626-a57f-eb51cec42306</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c0dd5d4756d9c310808b5a78752550e5"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c0dd5d4756d9c310808b5a78752550e5</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47b0d9c31075bb70e17e2535e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approval</value>
+        <variable display_value="Table">d909f99587003300663ca1bb36cb0ba4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c0dd5d4756d9c310808b5a78752550e5"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>c0dd5d4756d9c310808b5a78752550e5</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47e1d9c310664dc5e871d75be2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
+        <value>sys_id={{subflow.document_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c0dd5d4756d9c310808b5a78752550e5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c0dd5d4756d9c310808b5a78752550e5"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>15</order>
+        <parent_ui_id>d762098d-f596-47bf-9c52-e515e42ac0f9</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d473bd9c310bf0f83ee0aa281e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>0922a0db-ef1d-4937-b567-1bccf564b2ac</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c8dd5d473bd9c310bf0f83ee0aa281e4"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c8dd5d473bd9c310bf0f83ee0aa281e4</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47bbd9c310d41ac7993318fce2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>status=rejected^work_notes=fd-scripted</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>c8dd5d473bd9c310bf0f83ee0aa281e4</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d474cd9c310c0f20b8889c985e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approval</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c8dd5d473bd9c310bf0f83ee0aa281e4"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>c8dd5d473bd9c310bf0f83ee0aa281e4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d472ed9c310effedf9f5428f8e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c8dd5d473bd9c310bf0f83ee0aa281e4^sys_idNOT IN7fcd1d4702d9c3106f0194b548c3309d"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>values</input_name>
+        <instance>c8dd5d473bd9c310bf0f83ee0aa281e4</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"work_notes":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value. \n**Order number is offset by +1 in Error Handling Section.\n**Available options display upon pressing \".\" after fd_data\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_or_update_record.record.comments;","savedValue":""}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>7fcd1d4702d9c3106f0194b548c3309d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c8dd5d473bd9c310bf0f83ee0aa281e4"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Event">08dd9d4739d9c3105fef2a673e62b825</action_type>
+        <action_type_parent display_value="Create Event">04dd9d4716d9c31078979206e6a02b25</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>979a1b99-9196-4461-bf71-b0c57881ba29</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4732d9c31094b792abfcd5c9e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>3d5b9d74-5170-4a8b-8888-764b03ee96eb</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=ccdd5d4732d9c31094b792abfcd5c9e4"/>
+    <sys_element_mapping action="delete_multiple" query="id=ccdd5d4732d9c31094b792abfcd5c9e4"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver</field>
+        <id>ccdd5d4732d9c31094b792abfcd5c9e4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4708d9c31062cf7d3945469ce3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver_id</field>
+        <id>ccdd5d4732d9c31094b792abfcd5c9e4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47a0d9c31068dd289743523ee3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>company</field>
+        <id>ccdd5d4732d9c31094b792abfcd5c9e4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d476fd9c310c5cca404d012c8e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_name</field>
+        <id>ccdd5d4732d9c31094b792abfcd5c9e4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47e0d9c3105b955cb2e53c96e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_owner</field>
+        <id>ccdd5d4732d9c31094b792abfcd5c9e4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d479fd9c3106f9a93f3ffd3cde0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email_id</field>
+        <id>ccdd5d4732d9c31094b792abfcd5c9e4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47d1d9c31080db5a98fba385df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.email}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>ccdd5d4732d9c31094b792abfcd5c9e4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d473ed9c310b2eb55b40ca671e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>ccdd5d4732d9c31094b792abfcd5c9e4</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47e3d9c3108bb6e7580d81e6df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ccdd5d4732d9c31094b792abfcd5c9e4^sys_idNOT INc0dd5d4761d9c3101d116dba918b00df,c0dd5d47a6d9c310621766955a4b75e2,c4dd5d4793d9c310a6ccad8f3eeaefdf,c8dd5d47efd9c3103c41e19b1ad792e0,ccdd5d4780d9c310fe8167c2867d65e0,ccdd5d47dad9c3104a2a634e081824de"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>message</input_name>
+        <instance>ccdd5d4732d9c31094b792abfcd5c9e4</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"message":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn \u0027Your document has been approved\u0027;"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4761d9c3101d116dba918b00df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>status</input_name>
+        <instance>ccdd5d4732d9c31094b792abfcd5c9e4</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"status":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47a6d9c310621766955a4b75e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>company</input_name>
+        <instance>ccdd5d4732d9c31094b792abfcd5c9e4</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"company":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4793d9c310a6ccad8f3eeaefdf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>reason_for_return</input_name>
+        <instance>ccdd5d4732d9c31094b792abfcd5c9e4</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"reason_for_return":{"scriptActive":false,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\n"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47efd9c3103c41e19b1ad792e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>reason</input_name>
+        <instance>ccdd5d4732d9c31094b792abfcd5c9e4</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"reason":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_record.record.comments.getJournalEntry(-1);"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4780d9c310fe8167c2867d65e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>email_id</input_name>
+        <instance>ccdd5d4732d9c31094b792abfcd5c9e4</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"email_id":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47dad9c3104a2a634e081824de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ccdd5d4732d9c31094b792abfcd5c9e4"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Event">08dd9d4739d9c3105fef2a673e62b825</action_type>
+        <action_type_parent display_value="Create Event">04dd9d4716d9c31078979206e6a02b25</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>c8ebe44c-3487-4d00-9067-3ff0859af400</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4793d9c310a5398dcfaf2611e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>ced8cff1-e8ac-493c-bcc1-3a2cc25c0a0e</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c0dd5d4793d9c310a5398dcfaf2611e1"/>
+    <sys_element_mapping action="delete_multiple" query="id=c0dd5d4793d9c310a5398dcfaf2611e1"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver</field>
+        <id>c0dd5d4793d9c310a5398dcfaf2611e1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47c1d9c310aef6d7ed60186de1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.approver.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>approver_id</field>
+        <id>c0dd5d4793d9c310a5398dcfaf2611e1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47c2d9c31012580bc6b1cd8ae1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>company</field>
+        <id>c0dd5d4793d9c310a5398dcfaf2611e1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4737d9c31080605c6c3bd4d7e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.company.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_name</field>
+        <id>c0dd5d4793d9c310a5398dcfaf2611e1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47c0d9c310d7ac85dfa9758dde</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>document_owner</field>
+        <id>c0dd5d4793d9c310a5398dcfaf2611e1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47abd9c3104823359ab34686de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email_id</field>
+        <id>c0dd5d4793d9c310a5398dcfaf2611e1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4737d9c310bfef0204fb030bdd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.submitter.email}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>c0dd5d4793d9c310a5398dcfaf2611e1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47bad9c31066b9ca2e52ffefdd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sysid</field>
+        <id>c0dd5d4793d9c310a5398dcfaf2611e1</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4748d9c310c2ff534bdd4f02dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_08dd9d4739d9c3105fef2a673e62b825</table>
+        <value>{{1bccda56-a014-4626-a57f-eb51cec42306.Record.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c0dd5d4793d9c310a5398dcfaf2611e1^sys_idNOT INc0dd5d4730d9c3102ffff1b5ef8f90dc,c0dd5d47bed9c310c7843c2f34482edd,c8dd5d477cd9c310c1c0c74f5e52fbdc"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>reason</input_name>
+        <instance>c0dd5d4793d9c310a5398dcfaf2611e1</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"reason":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\n\nreturn fd_data._2__create_record.record.comments.getJournalEntry(-1);"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d4730d9c3102ffff1b5ef8f90dc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>email_id</input_name>
+        <instance>c0dd5d4793d9c310a5398dcfaf2611e1</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"email_id":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47bed9c310c7843c2f34482edd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>message</input_name>
+        <instance>c0dd5d4793d9c310a5398dcfaf2611e1</instance>
+        <referenced_table>sys_hub_action_instance</referenced_table>
+        <script>{"message":{"scriptActive":true,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value.\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/\nreturn \u0027Your document has been returned\u0027;"}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d477cd9c310c1c0c74f5e52fbdc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c0dd5d4793d9c310a5398dcfaf2611e1"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47a1d9c310bb401ef3ec0527db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>e0d3190d-f39b-4450-ac07-599a9b344b4f</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=ccdd5d47a1d9c310bb401ef3ec0527db"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ccdd5d47a1d9c310bb401ef3ec0527db</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47f7d9c310708c9a876724d5d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>x_snc_docapp_document_approver</value>
+        <variable display_value="Table">45ce8a4187120010663ca1bb36cb0bea</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ccdd5d47a1d9c310bb401ef3ec0527db</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d47b0d9c310f96a5bbdc8cb89db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>state!=submitted</value>
+        <variable display_value="Conditions">49ce8a4187120010663ca1bb36cb0bef</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=ccdd5d47a1d9c310bb401ef3ec0527db"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>ccdd5d47a1d9c310bb401ef3ec0527db</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4776d9c3105220aaacf12255db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_action_input_89ce8a4187120010663ca1bb36cb0be3</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record}}</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ccdd5d47a1d9c310bb401ef3ec0527db"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ccdd5d47a1d9c310bb401ef3ec0527db"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=00dd9d47d6d9c310e1328ef671888a08^sys_idNOT INc0dd5d474fd9c31043899788f044dbda,c0dd5d47cbd9c310a0da1299e4d414d8,c4dd5d471bd9c310e53ea5f41eceb3da,c8dd5d47fbd9c310f7319bff6b05c7da,ccdd5d4727d9c31039c28af1ab476fda,ccdd5d4766d9c310f92863a11d3713d7"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">73cd1d47dcd9c310cae5d883199b6ea0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>d762098d-f596-47bf-9c52-e515e42ac0f9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d474fd9c31043899788f044dbda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>d683e08e-e237-4968-9076-bdac84bfc528</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c0dd5d474fd9c31043899788f044dbda"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c0dd5d474fd9c31043899788f044dbda"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c0dd5d474fd9c31043899788f044dbda"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">73cd1d4702d9c310cfc66ee44f038f9f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>c8ebe44c-3487-4d00-9067-3ff0859af400</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47cbd9c310a0da1299e4d414d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>3d266c9b-fd12-4b9e-af17-c24120616c5f</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c0dd5d47cbd9c310a0da1299e4d414d8"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c0dd5d47cbd9c310a0da1299e4d414d8"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c0dd5d47cbd9c310a0da1299e4d414d8"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">77cd1d47b3d9c3100b8e4aa652120ba0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d471bd9c310e53ea5f41eceb3da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>979a1b99-9196-4461-bf71-b0c57881ba29</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c4dd5d471bd9c310e53ea5f41eceb3da"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>c4dd5d471bd9c310e53ea5f41eceb3da</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d47edd9c3100756767a6b2397d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>Approved</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=c4dd5d471bd9c310e53ea5f41eceb3da"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>c4dd5d471bd9c310e53ea5f41eceb3da</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47bdd9c3103ad90ddc8d0914d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}=approved</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c4dd5d471bd9c310e53ea5f41eceb3da"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c4dd5d471bd9c310e53ea5f41eceb3da"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7bcd1d476cd9c31036d799445b72819f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>979a1b99-9196-4461-bf71-b0c57881ba29</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47fbd9c310f7319bff6b05c7da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>423ea012-c51a-42bb-b340-023487961b5d</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=c8dd5d47fbd9c310f7319bff6b05c7da"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c8dd5d47fbd9c310f7319bff6b05c7da"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c8dd5d47fbd9c310f7319bff6b05c7da"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7fcd1d4729d9c310d12e7a480d9d7d9f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4727d9c31039c28af1ab476fda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>d762098d-f596-47bf-9c52-e515e42ac0f9</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=ccdd5d4727d9c31039c28af1ab476fda"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>ccdd5d4727d9c31039c28af1ab476fda</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d47c2d9c310266fe908968aacd9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>Rejected</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=ccdd5d4727d9c31039c28af1ab476fda"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>ccdd5d4727d9c31039c28af1ab476fda</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c0dd5d478bd9c310c198e59d9bfb47db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}=rejected</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=ccdd5d4727d9c31039c28af1ab476fda"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ccdd5d4727d9c31039c28af1ab476fda"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">77cd1d475dd9c31006553367e3dbd89f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Single Stage Approval">00dd9d47d6d9c310e1328ef671888a08</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d4766d9c310f92863a11d3713d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <ui_id>c8ebe44c-3487-4d00-9067-3ff0859af400</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=ccdd5d4766d9c310f92863a11d3713d7"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>ccdd5d4766d9c310f92863a11d3713d7</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>ccdd5d47f0d9c310d402bd28d597d3d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <value>Returned</value>
+        <variable display_value="Condition Label">f0af19c1c32632002841b63b12d3aea3</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=ccdd5d4766d9c310f92863a11d3713d7"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>ccdd5d4766d9c310f92863a11d3713d7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c4dd5d4730d9c3104d7f4b36a1deb8d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{8c318f1d-b260-48a9-89a8-fa06592d6975.record.state}}=returned</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=ccdd5d4766d9c310f92863a11d3713d7"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ccdd5d4766d9c310f92863a11d3713d7"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>document_id</element>
+        <help/>
+        <hint/>
+        <label>Document Id</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_00dd9d47d6d9c310e1328ef671888a08</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_id>c8dd5d4778d9c310605e35e59d21add8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Document Id</sys_name>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_00dd9d47d6d9c310e1328ef671888a08_document_id_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_00dd9d47d6d9c310e1328ef671888a08"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>04dd9d4703d9c310c1a9e3a51b11a708</sys_id>
+        <latest_snapshot>00dd9d47d6d9c310e1328ef671888a08</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=04dd9d4703d9c310c1a9e3a51b11a708"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=04dd9d4703d9c310c1a9e3a51b11a708^sys_idNOT INc4dd5d47cad9c31093fecb2e405e22d8"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>com.snc.process_flow.engine.ProcessPlan@69873caa</plan>
+        <plan_id display_value="Single Stage Approval">04dd9d4703d9c310c1a9e3a51b11a708</plan_id>
+        <snapshot>a690321ec7202010697d36d827c2601e</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c4dd5d47cad9c31093fecb2e405e22d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:48</sys_updated_on>
+    </sys_flow_subflow_plan>
+</record_update>

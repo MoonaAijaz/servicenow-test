@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:46</sys_created_on>
+        <sys_id>0cdd5d47a4d9c3101f304130c0d524ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>now.x_snc_docapp-workspace.*.x_snc_docapp.admin</sys_name>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_security_acl display_value="now.x_snc_docapp-workspace.*">c8dd5d4749d9c3104061ab49496c45c2</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_0cdd5d47a4d9c3101f304130c0d524ba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:46</sys_updated_on>
+        <sys_user_role display_value="x_snc_docapp.admin" name="x_snc_docapp.admin">8cdd9d4701d9c31028751936d3bc526b</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

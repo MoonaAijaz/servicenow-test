@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>This is the admin role for the Document Approval App. An user with this role can create, read, write and delete in the tables document_approval and document_approval_category</description>
+        <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
+        <federated_id/>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_docapp.admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:42</sys_created_on>
+        <sys_id>8cdd9d4701d9c31028751936d3bc526b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_docapp.admin</sys_name>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_user_role_8cdd9d4701d9c31028751936d3bc526b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:42</sys_updated_on>
+    </sys_user_role>
+</record_update>

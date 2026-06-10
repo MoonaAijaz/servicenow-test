@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_screen">
+    <sys_ux_applicability_m2m_screen action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Document Admin">ffcd5d4707d9c310eeb2c5adea4c317f</applicability>
+        <order>100</order>
+        <screen display_value="List Admin">ffcd5d470ed9c31029fd7daf79a71978</screen>
+        <sys_class_name>sys_ux_applicability_m2m_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:45</sys_created_on>
+        <sys_id>f7cd5d4787d9c310dd0c35079b27b377</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_screen_f7cd5d4787d9c310dd0c35079b27b377</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:45</sys_updated_on>
+    </sys_ux_applicability_m2m_screen>
+</record_update>

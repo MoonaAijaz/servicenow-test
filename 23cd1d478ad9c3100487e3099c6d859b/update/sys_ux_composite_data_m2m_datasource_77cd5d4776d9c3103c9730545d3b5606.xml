@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_datasource">
+    <sys_ux_composite_data_m2m_datasource action="INSERT_OR_UPDATE">
+        <dataset display_value="Document Approval Search">77cd5d475fd9c310bde14685d6574b07</dataset>
+        <datasource display_value="Genius Result Data Source">6d7939f1ffe31010968af5a1703bf153</datasource>
+        <sys_class_name>sys_ux_composite_data_m2m_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:29</sys_created_on>
+        <sys_id>77cd5d4776d9c3103c9730545d3b5606</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_datasource_77cd5d4776d9c3103c9730545d3b5606</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:29</sys_updated_on>
+    </sys_ux_composite_data_m2m_datasource>
+</record_update>

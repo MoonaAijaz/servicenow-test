@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_stream_m2m_master_item">
+    <sys_sg_item_stream_m2m_master_item action="INSERT_OR_UPDATE">
+        <item_stream display_value="Needs Attention Item Stream">37cd5d47ccd9c3103fb60f17a3edd6ab</item_stream>
+        <master_item display_value="Needs Attention Main Item">3bcd5d471fd9c310c5e2a80cd7dcdaa9</master_item>
+        <sys_class_name>sys_sg_item_stream_m2m_master_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:42</sys_created_on>
+        <sys_id>3fcd5d47e4d9c31021edb6d2a26834a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_sg_item_stream_m2m_master_item_3fcd5d47e4d9c31021edb6d2a26834a8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:42</sys_updated_on>
+    </sys_sg_item_stream_m2m_master_item>
+</record_update>

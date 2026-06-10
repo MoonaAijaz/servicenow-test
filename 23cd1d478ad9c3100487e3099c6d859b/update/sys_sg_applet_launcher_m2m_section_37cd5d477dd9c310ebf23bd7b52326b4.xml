@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_applet_launcher_m2m_section">
+    <sys_sg_applet_launcher_m2m_section action="INSERT_OR_UPDATE">
+        <applet_launcher display_value="DocApp">3bcd5d4765d9c310fb8ffb3db125c2b3</applet_launcher>
+        <order>10</order>
+        <section display_value="Document Approvals">33cd5d4781d9c3100bcb63151d471fb4</section>
+        <sys_class_name>sys_sg_applet_launcher_m2m_section</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:46</sys_created_on>
+        <sys_id>37cd5d477dd9c310ebf23bd7b52326b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_sg_applet_launcher_m2m_section_37cd5d477dd9c310ebf23bd7b52326b4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:46</sys_updated_on>
+    </sys_sg_applet_launcher_m2m_section>
+</record_update>

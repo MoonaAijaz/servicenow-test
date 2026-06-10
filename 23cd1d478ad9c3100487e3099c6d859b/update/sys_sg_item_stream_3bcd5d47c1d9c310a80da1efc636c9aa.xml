@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_stream">
+    <sys_sg_item_stream action="INSERT_OR_UPDATE">
+        <data_item display_value="di_doc_approvals_this_month">3bcd5d479ad9c31090bb311d3af164ae</data_item>
+        <interleaved_field/>
+        <name>Approvals this month Item Stream</name>
+        <sys_class_name>sys_sg_item_stream</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:46</sys_created_on>
+        <sys_id>3bcd5d47c1d9c310a80da1efc636c9aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Approvals this month Item Stream</sys_name>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_sg_item_stream_3bcd5d47c1d9c310a80da1efc636c9aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:46</sys_updated_on>
+        <table>x_snc_docapp_document_approver</table>
+    </sys_sg_item_stream>
+</record_update>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_aw_form_header_secondary_values">
+    <sys_aw_form_header_secondary_values action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conditions/>
+        <field>document.approval_category</field>
+        <form_header display_value="x_snc_docapp_document_approver">08dd9d470dd9c310116b5836ffb05542</form_header>
+        <order>400</order>
+        <roles/>
+        <sys_class_name>sys_aw_form_header_secondary_values</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:41</sys_created_on>
+        <sys_id>08dd9d4708d9c3102afd8c85931a4d3f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>document.approval_category</sys_name>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_aw_form_header_secondary_values_08dd9d4708d9c3102afd8c85931a4d3f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:41</sys_updated_on>
+    </sys_aw_form_header_secondary_values>
+</record_update>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="m2m_search_context_config_search_source">
+    <m2m_search_context_config_search_source action="INSERT_OR_UPDATE">
+        <order>200</order>
+        <search_context_config display_value="Document Approvals Search">ccdd9d47ced9c3107a4f3de5bfa8ca5b</search_context_config>
+        <source display_value="Document Approval Category">c8dd9d470ed9c310c955bc9438b2445b</source>
+        <sys_class_name>m2m_search_context_config_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:32</sys_created_on>
+        <sys_id>c0dd9d47a2d9c310222999ba858f475b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>m2m_search_context_config_search_source_c0dd9d47a2d9c310222999ba858f475b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:32</sys_updated_on>
+    </m2m_search_context_config_search_source>
+</record_update>

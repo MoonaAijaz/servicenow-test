@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="Document Approvals">c8dd9d47a3d9c31032f60222cad3a44d</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role display_value="x_snc_docapp.admin" name="x_snc_docapp.admin">8cdd9d4701d9c31028751936d3bc526b</role>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ccdd9d4726d9c310e90f8723deb9254a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>c8dd9d47a3d9c31032f60222cad3a44d</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>par_dashboard_permission_ccdd9d4726d9c310e90f8723deb9254a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:42</sys_updated_on>
+        <user/>
+    </par_dashboard_permission>
+</record_update>

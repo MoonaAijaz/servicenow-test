@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Record default">3fcd5d47bdd9c310dff0dee326031e60</macroponent>
+        <name>showOnloadAlerts</name>
+        <preset/>
+        <required_translations>[
+    
+]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api,event,imports}) {
+  var paramsString = api.context.props.extraParams,
+    paramsObj = paramsString?.split('/'),
+    alerts;
+
+  if (!paramsObj || !paramsObj.length || (paramsObj.indexOf('alerts') < 0)) return;
+
+  alerts = paramsObj[paramsObj.indexOf('alerts') + 1];
+  try {
+    alerts = JSON.parse(alerts);
+  } catch(e) {}
+
+  if (!alerts)
+    return;
+  if (typeof alerts == 'string') {
+    alerts = [{
+      id: "record-alert-1",
+      status: "info",
+      icon: "info-circle-outline",
+      content: alerts,
+      action: {
+        type: "dismiss"
+      }
+    }];
+  }
+  api.emit('NOW_UXF_PAGE#ADD_NOTIFICATIONS', {
+    items: alerts
+  });
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:51</sys_created_on>
+        <sys_id>77cd5d4794d9c3102eb6ebd67e3aa511</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>showOnloadAlerts</sys_name>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_ux_client_script_77cd5d4794d9c3102eb6ebd67e3aa511</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:51</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>

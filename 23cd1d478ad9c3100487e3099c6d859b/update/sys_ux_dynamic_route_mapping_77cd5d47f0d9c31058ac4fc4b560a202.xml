@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_dynamic_route_mapping">
+    <sys_ux_dynamic_route_mapping action="INSERT_OR_UPDATE">
+        <param_payload>{&#13;
+  "route": "record",&#13;
+  "targetRoute": "",&#13;
+  "fields": {&#13;
+    "table": "{{table}}",&#13;
+    "sysId": "{{sys_id}}"&#13;
+  },&#13;
+  "params": "",&#13;
+  "redirect": true,&#13;
+  "passiveNavigation": "",&#13;
+  "title": "",&#13;
+  "multiInstField": "",&#13;
+  "external": ""&#13;
+}</param_payload>
+        <route_config display_value="Document Approval Workspace Route Config">7bcd5d47fdd9c31034a659a80dbda602</route_config>
+        <source_component>workspace_global_search</source_component>
+        <sys_class_name>sys_ux_dynamic_route_mapping</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>77cd5d47f0d9c31058ac4fc4b560a202</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>workspace_global_search</sys_name>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_ux_dynamic_route_mapping_77cd5d47f0d9c31058ac4fc4b560a202</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:34</sys_updated_on>
+        <table>x_snc_docapp_document_approver</table>
+    </sys_ux_dynamic_route_mapping>
+</record_update>

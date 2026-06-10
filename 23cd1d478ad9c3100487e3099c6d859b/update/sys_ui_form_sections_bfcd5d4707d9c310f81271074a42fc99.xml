@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="bfcd5d4707d9c310f81271074a42fc99" sys_domain="global" table="x_snc_docapp_document_approver" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b3cd5d47add9c3107dc042c29edd859a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_docapp_document_approver" name="x_snc_docapp_document_approver" sys_domain="global" view="ff0a50fe315103109f15cd9ab324b13d">bfcd5d4707d9c310f81271074a42fc99</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_docapp_document_approver" sys_domain="global" view="ff0a50fe315103109f15cd9ab324b13d">f3cd5d47cad9c310c75bab6a0614f199</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_docapp_document_approver</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-10 07:02:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>bfcd5d4707d9c310f81271074a42fc99</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_docapp_document_approver</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_bfcd5d4707d9c310f81271074a42fc99</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-10 07:02:35</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace" name="workspace">ff0a50fe315103109f15cd9ab324b13d</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

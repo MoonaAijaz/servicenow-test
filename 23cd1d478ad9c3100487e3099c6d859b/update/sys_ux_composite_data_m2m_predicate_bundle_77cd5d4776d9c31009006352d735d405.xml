@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_predicate_bundle">
+    <sys_ux_composite_data_m2m_predicate_bundle action="INSERT_OR_UPDATE">
+        <dataset display_value="doc-approval-get-all">7fcd5d4744d9c310321b6522c3f57a07</dataset>
+        <order>1</order>
+        <predicate_bundle display_value="document-approval-view-config-bundle">77cd5d4766d9c310a7f84fb7daedef04</predicate_bundle>
+        <sys_class_name>sys_ux_composite_data_m2m_predicate_bundle</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 07:02:32</sys_created_on>
+        <sys_id>77cd5d4776d9c31009006352d735d405</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DocApp" source="x_snc_docapp">23cd1d478ad9c3100487e3099c6d859b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DocApp">23cd1d478ad9c3100487e3099c6d859b</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_predicate_bundle_77cd5d4776d9c31009006352d735d405</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 07:02:32</sys_updated_on>
+    </sys_ux_composite_data_m2m_predicate_bundle>
+</record_update>
